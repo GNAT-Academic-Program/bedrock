@@ -80,6 +80,7 @@ package Bedrock.Input with SPARK_Mode, Pure is
       Window_Hidden,
       Window_Resized,     --  Size is the new client size
       Window_Moved,       --  Position is the new origin
+      Window_DPI_Changed,
       Window_Focus_In,
       Window_Focus_Out,
       Window_Close,       --  user asked to close this window
