@@ -111,6 +111,8 @@ package Bedrock.Input with SPARK_Mode, Pure is
             Size : Screen.Size;
          when Window_Moved =>
             Position : Point;
+         when Window_DPI_Changed =>
+            DPI : Positive;
          when Key_Down | Key_Up =>
             Key      : Input.Key := Key_Unknown;
             Mods     : Modifiers := No_Modifiers;
